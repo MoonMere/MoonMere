@@ -36,7 +36,7 @@ I designed rule files, hooks and skills for Claude Code to manage how AI works. 
 
 - Same model and same 78 questions **across 39 versions of Claude Code**, testing how updates affect accuracy and the amount of thinking, run 3 times per question per version (9,126 prompts in total).
 - I raised the question, decided to test all 39 versions and to add thinking as a measure, and built the evaluation program with Fable 5.2. The judging rules were published before the run to avoid hindsight bias.
-- Preliminary finding: the latest 5 versions think noticeably less, with no significant change in accuracy.
+- Preliminary finding: the latest 5 versions think less, and no difference in accuracy was declared.
 
 ### [Tutorial videos on agent development and FDE](https://github.com/MoonMere/agent-and-fde-course)
 
@@ -126,7 +126,7 @@ More of my photos are in [Phone Photos](https://github.com/MoonMere/phone-photos
 
 - 同一模型、同样 78 道题，**横跨 39 个版本的 Claude Code**，评估更新对准确率与思考量的影响，每版每题 3 次，共 9126 次提问。
 - 我提出问题，确定 39 个版本全测并加测思考量，借助 Fable 5.2 搭建评测程序。判定规则在测试前公开，防事后偏差。
-- 初步结论：最新 5 个版本思考量明显下降，准确率无显著变化。
+- 初步结论：最新 5 个版本思考量减少，准确率没有判出差别。
 
 ### [Agent 开发与 FDE 教学视频](https://github.com/MoonMere/agent-and-fde-course)
 
